@@ -1,7 +1,7 @@
 @ Summoner
 ## Description
 
-Various utilities inspired by procServ, Terminado etc.
+Various utilities inspired by procServ, Terminado etc. THe name is derived from a legal synomym of a "Process Server"...a summoner; one who delivers a court summons. 
 They are to provide remote console access through various means:
 - classic telnet interface
 + over ssh
