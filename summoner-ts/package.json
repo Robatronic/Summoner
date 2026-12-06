@@ -2,12 +2,23 @@
   "name": "summoner-ts",
   "version": "0.1.0",
   "description": "",
+  "type": "module",
   "main": "dist/index.js",
+  "workspaces": [
+    "packages/*",
+    "apps/*"
+  ],
   "scripts": {
-    "build": "tsc"
+    "build": "tsc -p tsconfig.json && npm run build --workspaces --if-present",
+    "typecheck": "tsc -p tsconfig.json --noEmit && npm run typecheck --workspaces --if-present",
+    "test": "vitest run",
+    "test:watch": "vitest watch",
+    "start": "node dist/index.js"
   },
   "devDependencies": {
-    "typescript": "^6.0.3"
+    "@types/node": "^24.19.4",
+    "typescript": "^6.0.3",
+    "vitest": "^5.1.2"
   },
   "private": true
 }
